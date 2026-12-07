@@ -1,0 +1,138 @@
+check_id,category,column,metric,value,status,detail
+dataset_source,dataset,,source_filename,precision_agriculture_dataset.csv,info,loaded from /home/walid/Desktop/programming/ml_mini_projet/precision_agriculture_dataset.csv
+dataset_source_sha256,dataset,,source_sha256,f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2,info,SHA-256 of source file
+dataset_raw_copy,dataset,,raw_copy_filename,precision_agriculture_dataset_raw.csv,pass,"unchanged copy, hash must match the source"
+dataset_shape,dataset,,row_count,15000,info,rows in raw file
+dataset_shape_cols,dataset,,column_count_excluding_row_id,32,info,columns in raw file
+dataset_target,schema,environmental_condition,target_column,environmental_condition,info,"candidate, to confirm with instructor"
+row_id_unique,row_id,row_id,n_unique,15000,pass,row_id 0..n-1 in file order
+schema_timestamp,schema,timestamp,n_unique_non_missing,15000,info,first example: '2024-01-01 00:00:00'
+schema_sensor_node_id,schema,sensor_node_id,n_unique_non_missing,30,info,first example: 'SN_007'
+schema_field_zone,schema,field_zone,n_unique_non_missing,5,info,first example: 'Zone_C'
+schema_latitude,schema,latitude,n_unique_non_missing,14957,info,first example: '11.696902'
+schema_longitude,schema,longitude,n_unique_non_missing,14929,info,first example: '78.726563'
+schema_crop_type,schema,crop_type,n_unique_non_missing,5,info,first example: 'Tomato'
+schema_growth_stage,schema,growth_stage,n_unique_non_missing,5,info,first example: 'Seedling'
+schema_air_temperature_c,schema,air_temperature_c,n_unique_non_missing,1929,info,first example: '22.68'
+schema_relative_humidity_pct,schema,relative_humidity_pct,n_unique_non_missing,4780,info,first example: '87.98'
+schema_soil_temperature_c,schema,soil_temperature_c,n_unique_non_missing,2041,info,first example: '21.2'
+schema_soil_moisture_pct,schema,soil_moisture_pct,n_unique_non_missing,5471,info,first example: '56.98'
+schema_soil_ph,schema,soil_ph,n_unique_non_missing,396,info,first example: '6.75'
+schema_soil_ec_ds_m,schema,soil_ec_ds_m,n_unique_non_missing,301,info,first example: '1.82'
+schema_nitrogen_mg_kg,schema,nitrogen_mg_kg,n_unique_non_missing,7452,info,first example: '57.91'
+schema_phosphorus_mg_kg,schema,phosphorus_mg_kg,n_unique_non_missing,5435,info,first example: '51.94'
+schema_potassium_mg_kg,schema,potassium_mg_kg,n_unique_non_missing,7459,info,first example: '91.61'
+schema_atmospheric_pressure_hpa,schema,atmospheric_pressure_hpa,n_unique_non_missing,3147,info,first example: '1012.26'
+schema_solar_radiation_w_m2,schema,solar_radiation_w_m2,n_unique_non_missing,6582,info,first example: '0.0'
+schema_light_intensity_lux,schema,light_intensity_lux,n_unique_non_missing,6821,info,first example: '0.0'
+schema_wind_speed_m_s,schema,wind_speed_m_s,n_unique_non_missing,1044,info,first example: '2.6'
+schema_wind_direction_deg,schema,wind_direction_deg,n_unique_non_missing,12189,info,first example: '144.18'
+schema_rainfall_mm,schema,rainfall_mm,n_unique_non_missing,1236,info,first example: '1.65'
+schema_leaf_wetness_pct,schema,leaf_wetness_pct,n_unique_non_missing,4704,info,first example: '62.35'
+schema_co2_ppm,schema,co2_ppm,n_unique_non_missing,9895,info,first example: '418.77'
+schema_evapotranspiration_mm,schema,evapotranspiration_mm,n_unique_non_missing,512,info,first example: '0.62'
+schema_irrigation_status,schema,irrigation_status,n_unique_non_missing,2,info,first example: 'Off'
+schema_irrigation_amount_l,schema,irrigation_amount_l,n_unique_non_missing,2807,info,first example: '0.0'
+schema_water_flow_rate_l_min,schema,water_flow_rate_l_min,n_unique_non_missing,1217,info,first example: '0.0'
+schema_battery_level_pct,schema,battery_level_pct,n_unique_non_missing,5376,info,first example: '69.23'
+schema_signal_strength_dbm,schema,signal_strength_dbm,n_unique_non_missing,4737,info,first example: '-86.89'
+schema_sensor_status,schema,sensor_status,n_unique_non_missing,3,info,first example: 'Active'
+schema_environmental_condition,schema,environmental_condition,n_unique_non_missing,5,info,first example: 'High_Humidity'
+missing_timestamp,missing_values,timestamp,missing_count,0,pass,0.0% missing
+missing_sensor_node_id,missing_values,sensor_node_id,missing_count,0,pass,0.0% missing
+missing_field_zone,missing_values,field_zone,missing_count,0,pass,0.0% missing
+missing_latitude,missing_values,latitude,missing_count,0,pass,0.0% missing
+missing_longitude,missing_values,longitude,missing_count,0,pass,0.0% missing
+missing_crop_type,missing_values,crop_type,missing_count,0,pass,0.0% missing
+missing_growth_stage,missing_values,growth_stage,missing_count,0,pass,0.0% missing
+missing_air_temperature_c,missing_values,air_temperature_c,missing_count,0,pass,0.0% missing
+missing_relative_humidity_pct,missing_values,relative_humidity_pct,missing_count,0,pass,0.0% missing
+missing_soil_temperature_c,missing_values,soil_temperature_c,missing_count,0,pass,0.0% missing
+missing_soil_moisture_pct,missing_values,soil_moisture_pct,missing_count,0,pass,0.0% missing
+missing_soil_ph,missing_values,soil_ph,missing_count,0,pass,0.0% missing
+missing_soil_ec_ds_m,missing_values,soil_ec_ds_m,missing_count,0,pass,0.0% missing
+missing_nitrogen_mg_kg,missing_values,nitrogen_mg_kg,missing_count,0,pass,0.0% missing
+missing_phosphorus_mg_kg,missing_values,phosphorus_mg_kg,missing_count,0,pass,0.0% missing
+missing_potassium_mg_kg,missing_values,potassium_mg_kg,missing_count,0,pass,0.0% missing
+missing_atmospheric_pressure_hpa,missing_values,atmospheric_pressure_hpa,missing_count,0,pass,0.0% missing
+missing_solar_radiation_w_m2,missing_values,solar_radiation_w_m2,missing_count,0,pass,0.0% missing
+missing_light_intensity_lux,missing_values,light_intensity_lux,missing_count,0,pass,0.0% missing
+missing_wind_speed_m_s,missing_values,wind_speed_m_s,missing_count,0,pass,0.0% missing
+missing_wind_direction_deg,missing_values,wind_direction_deg,missing_count,0,pass,0.0% missing
+missing_rainfall_mm,missing_values,rainfall_mm,missing_count,0,pass,0.0% missing
+missing_leaf_wetness_pct,missing_values,leaf_wetness_pct,missing_count,0,pass,0.0% missing
+missing_co2_ppm,missing_values,co2_ppm,missing_count,0,pass,0.0% missing
+missing_evapotranspiration_mm,missing_values,evapotranspiration_mm,missing_count,0,pass,0.0% missing
+missing_irrigation_status,missing_values,irrigation_status,missing_count,0,pass,0.0% missing
+missing_irrigation_amount_l,missing_values,irrigation_amount_l,missing_count,0,pass,0.0% missing
+missing_water_flow_rate_l_min,missing_values,water_flow_rate_l_min,missing_count,0,pass,0.0% missing
+missing_battery_level_pct,missing_values,battery_level_pct,missing_count,0,pass,0.0% missing
+missing_signal_strength_dbm,missing_values,signal_strength_dbm,missing_count,0,pass,0.0% missing
+missing_sensor_status,missing_values,sensor_status,missing_count,0,pass,0.0% missing
+missing_environmental_condition,missing_values,environmental_condition,missing_count,0,pass,0.0% missing
+duplicate_full_rows,duplicates,,full duplicate rows,0,pass,full duplicate rows
+duplicate_row_id,duplicates,,duplicate row_id,0,pass,duplicate row_id
+duplicate_timestamps,duplicates,timestamp,repeated timestamps (2nd+ occurrence),0,pass,repeated timestamps (2nd+ occurrence)
+duplicate_timestamps_per_sensor,duplicates,timestamp,repeated timestamp for same sensor,0,pass,repeated timestamp for same sensor
+timestamp_parse,timestamps,timestamp,parse_failures,0,pass,non-missing values that don't parse as datetime
+timestamp_min,timestamps,timestamp,min,2024-01-01 00:00:00,info,earliest timestamp
+timestamp_max,timestamps,timestamp,max,2024-11-08 11:30:00,info,latest timestamp
+timestamp_order,timestamps,timestamp,is_monotonic_increasing,True,info,in file order
+timestamp_out_of_order,timestamps,timestamp,rows_earlier_than_previous,0,pass,consecutive pairs going backwards
+timestamp_interval,timestamps,timestamp,median_interval_minutes,30.0,info,"basic check, full analysis is Step 1"
+type_timestamp,types,timestamp,inferred_type,datetime,pass,bad_parse=0
+type_sensor_node_id,types,sensor_node_id,inferred_type,text/categorical,pass,bad_parse=15000
+type_field_zone,types,field_zone,inferred_type,text/categorical,pass,bad_parse=15000
+type_latitude,types,latitude,inferred_type,float,pass,bad_parse=0
+type_longitude,types,longitude,inferred_type,float,pass,bad_parse=0
+type_crop_type,types,crop_type,inferred_type,text/categorical,pass,bad_parse=15000
+type_growth_stage,types,growth_stage,inferred_type,text/categorical,pass,bad_parse=15000
+type_air_temperature_c,types,air_temperature_c,inferred_type,float,pass,bad_parse=0
+type_relative_humidity_pct,types,relative_humidity_pct,inferred_type,float,pass,bad_parse=0
+type_soil_temperature_c,types,soil_temperature_c,inferred_type,float,pass,bad_parse=0
+type_soil_moisture_pct,types,soil_moisture_pct,inferred_type,float,pass,bad_parse=0
+type_soil_ph,types,soil_ph,inferred_type,float,pass,bad_parse=0
+type_soil_ec_ds_m,types,soil_ec_ds_m,inferred_type,float,pass,bad_parse=0
+type_nitrogen_mg_kg,types,nitrogen_mg_kg,inferred_type,float,pass,bad_parse=0
+type_phosphorus_mg_kg,types,phosphorus_mg_kg,inferred_type,float,pass,bad_parse=0
+type_potassium_mg_kg,types,potassium_mg_kg,inferred_type,float,pass,bad_parse=0
+type_atmospheric_pressure_hpa,types,atmospheric_pressure_hpa,inferred_type,float,pass,bad_parse=0
+type_solar_radiation_w_m2,types,solar_radiation_w_m2,inferred_type,float,pass,bad_parse=0
+type_light_intensity_lux,types,light_intensity_lux,inferred_type,float,pass,bad_parse=0
+type_wind_speed_m_s,types,wind_speed_m_s,inferred_type,float,pass,bad_parse=0
+type_wind_direction_deg,types,wind_direction_deg,inferred_type,float,pass,bad_parse=0
+type_rainfall_mm,types,rainfall_mm,inferred_type,float,pass,bad_parse=0
+type_leaf_wetness_pct,types,leaf_wetness_pct,inferred_type,float,pass,bad_parse=0
+type_co2_ppm,types,co2_ppm,inferred_type,float,pass,bad_parse=0
+type_evapotranspiration_mm,types,evapotranspiration_mm,inferred_type,float,pass,bad_parse=0
+type_irrigation_status,types,irrigation_status,inferred_type,text/categorical,pass,bad_parse=15000
+type_irrigation_amount_l,types,irrigation_amount_l,inferred_type,float,pass,bad_parse=0
+type_water_flow_rate_l_min,types,water_flow_rate_l_min,inferred_type,float,pass,bad_parse=0
+type_battery_level_pct,types,battery_level_pct,inferred_type,float,pass,bad_parse=0
+type_signal_strength_dbm,types,signal_strength_dbm,inferred_type,float,pass,bad_parse=0
+type_sensor_status,types,sensor_status,inferred_type,text/categorical,pass,bad_parse=15000
+type_environmental_condition,types,environmental_condition,inferred_type,text/categorical,pass,bad_parse=15000
+impossible_latitude,impossible_values,latitude,out_of_range_count,0,pass,"rule [-90, 90]; below=0, above=0; observed [10.800309, 13.199668]"
+impossible_longitude,impossible_values,longitude,out_of_range_count,0,pass,"rule [-180, 180]; below=0, above=0; observed [78.500086, 80.299811]"
+impossible_air_temperature_c,impossible_values,air_temperature_c,out_of_range_count,0,pass,"rule [-80, 60]; below=0, above=0; observed [15.0, 39.61]"
+impossible_relative_humidity_pct,impossible_values,relative_humidity_pct,out_of_range_count,0,pass,"rule [0, 100]; below=0, above=0; observed [30.0, 98.0]"
+impossible_soil_temperature_c,impossible_values,soil_temperature_c,out_of_range_count,0,pass,"rule [-80, 60]; below=0, above=0; observed [14.0, 38.0]"
+impossible_soil_moisture_pct,impossible_values,soil_moisture_pct,out_of_range_count,0,pass,"rule [0, 100]; below=0, above=0; observed [10.0, 95.0]"
+impossible_soil_ph,impossible_values,soil_ph,out_of_range_count,0,pass,"rule [0, 14]; below=0, above=0; observed [4.5, 8.5]"
+impossible_soil_ec_ds_m,impossible_values,soil_ec_ds_m,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.2, 3.41]"
+impossible_nitrogen_mg_kg,impossible_values,nitrogen_mg_kg,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [15.0, 150.0]"
+impossible_phosphorus_mg_kg,impossible_values,phosphorus_mg_kg,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [10.0, 100.0]"
+impossible_potassium_mg_kg,impossible_values,potassium_mg_kg,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [20.0, 160.0]"
+impossible_atmospheric_pressure_hpa,impossible_values,atmospheric_pressure_hpa,out_of_range_count,0,pass,"rule [870, 1085]; below=0, above=0; observed [982.94, 1030.0]"
+impossible_solar_radiation_w_m2,impossible_values,solar_radiation_w_m2,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 949.23]"
+impossible_light_intensity_lux,impossible_values,light_intensity_lux,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 100000.0]"
+impossible_wind_speed_m_s,impossible_values,wind_speed_m_s,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.01, 15.0]"
+impossible_wind_direction_deg,impossible_values,wind_direction_deg,out_of_range_count,0,pass,"rule [0, 360]; below=0, above=0; observed [0.01, 359.98]"
+impossible_rainfall_mm,impossible_values,rainfall_mm,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 39.07]"
+impossible_leaf_wetness_pct,impossible_values,leaf_wetness_pct,out_of_range_count,0,pass,"rule [0, 100]; below=0, above=0; observed [0.18, 98.45]"
+impossible_co2_ppm,impossible_values,co2_ppm,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [300.0, 600.34]"
+impossible_evapotranspiration_mm,impossible_values,evapotranspiration_mm,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 5.37]"
+impossible_irrigation_amount_l,impossible_values,irrigation_amount_l,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 79.99]"
+impossible_water_flow_rate_l_min,impossible_values,water_flow_rate_l_min,out_of_range_count,0,pass,"rule [0, inf]; below=0, above=0; observed [0.0, 15.0]"
+impossible_battery_level_pct,impossible_values,battery_level_pct,out_of_range_count,0,pass,"rule [0, 100]; below=0, above=0; observed [10.0, 100.0]"
+impossible_signal_strength_dbm,impossible_values,signal_strength_dbm,out_of_range_count,0,pass,"rule [-150, 0]; below=0, above=0; observed [-100.0, -30.0]"

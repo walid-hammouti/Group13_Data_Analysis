@@ -13,3 +13,11 @@ At the end you get `Data/data_quality_report.csv`.
 ```bash
 pip install -r requirements.txt
 ```
+
+## What I found
+
+15,000 rows, 32 columns. No missing values, no duplicates, no impossible values. Timestamps look clean: 2024-01-01 to 2024-11-08, in order, one every 30 minutes.
+
+I used `environmental_condition` as the target for now — still to confirm with the instructor.
+
+Next for me: Tasks 5-7 (leakage + exploration).
