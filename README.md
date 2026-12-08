@@ -20,4 +20,4 @@ pip install -r requirements.txt
 
 I used `environmental_condition` as the target for now — still to confirm with the instructor.
 
-Next for me: Tasks 5-7 (leakage + exploration).
+Now on branch `data/02-leakage-eda`: Tasks 5-7 (leakage + exploration) in `notebooks/02_leakage_and_exploration.ipynb`.
