@@ -4,7 +4,7 @@ dataset_source_sha256,dataset,,source_sha256,f7129d10677bdce18b177529f482f497e1f
 dataset_raw_copy,dataset,,raw_copy_filename,precision_agriculture_dataset_raw.csv,pass,"unchanged copy, hash must match the source"
 dataset_shape,dataset,,row_count,15000,info,rows in raw file
 dataset_shape_cols,dataset,,column_count_excluding_row_id,32,info,columns in raw file
-dataset_target,schema,environmental_condition,target_column,environmental_condition,info,"candidate, to confirm with instructor"
+dataset_target,schema,environmental_condition,target_column,environmental_condition,info,"target per project brief (§4, §5.2)"
 row_id_unique,row_id,row_id,n_unique,15000,pass,row_id 0..n-1 in file order
 schema_timestamp,schema,timestamp,n_unique_non_missing,15000,info,first example: '2024-01-01 00:00:00'
 schema_sensor_node_id,schema,sensor_node_id,n_unique_non_missing,30,info,first example: 'SN_007'
