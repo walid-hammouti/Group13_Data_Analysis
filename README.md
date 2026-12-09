@@ -20,4 +20,6 @@ pip install -r requirements.txt
 
 I used `environmental_condition` as the target for now — still to confirm with the instructor.
 
-Now on branch `data/02-leakage-eda`: Tasks 5-7 (leakage + exploration) in `notebooks/02_leakage_and_exploration.ipynb`.
+Branch `data/02-leakage-eda` (Tasks 5-7) is in `notebooks/02_leakage_and_exploration.ipynb`. Quick version: the irrigation columns just repeat Dry_Stress, so we remove them later. Classes are quite unbalanced (Optimal 42.6%, Heat_Stress only 4.0%).
+
+Next: Tasks 8-9 (cleaning).
