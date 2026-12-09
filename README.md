@@ -2,24 +2,31 @@
 
 Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-project.
 
-## This branch
+## Notebooks (in order)
 
-`data/01-load-check` is HAMMOUTI Walid's part: load the dataset and check it (Tasks 1-4). Nothing fancy yet, no cleaning.
+1. **`notebooks/01_load_and_check.ipynb`** — Tasks 1-4 (branch `data/01-load-check`, merged)
+   Loads the raw file, keeps an untouched copy in `Data/raw/`, adds `row_id`, checks missing/duplicates/timestamps/types/impossible values.
+   → `Data/data_quality_report.csv`
 
-Notebook: `notebooks/01_load_and_check.ipynb` — open it and **Run All**. It looks for `precision_agriculture_dataset.csv` in the folder above the repo, in `Data/`, or in `Data/raw/`.
+2. **`notebooks/02_leakage_and_exploration.ipynb`** — Tasks 5-7 (branch `data/02-leakage-eda`)
+   Leakage check, target distribution, summaries and pictures. Nothing is fitted here.
+   → `Data/Exploratory_Data.csv`, `Data/class_distribution.csv`, `Data/leakage_review.csv`, figures in `Results/Figures/`
 
-At the end you get `Data/data_quality_report.csv`.
+## Run it
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## What I found
+Then open a notebook and **Run All**. The dataset (`precision_agriculture_dataset.csv`) can be in the folder above the repo, in `Data/`, or in `Data/raw/` — the notebooks find it.
 
-15,000 rows, 32 columns. No missing values, no duplicates, no impossible values. Timestamps look clean: 2024-01-01 to 2024-11-08, in order, one every 30 minutes.
+## What we found so far
 
-I used `environmental_condition` as the target for now — still to confirm with the instructor.
+- 15,000 rows, 32 columns. No missing values, no duplicates, no impossible values. Timestamps: 2024-01-01 to 2024-11-08, in order, every 30 minutes.
+- The irrigation columns (`irrigation_status`, `irrigation_amount_l`, `water_flow_rate_l_min`) just repeat Dry_Stress, so we remove them at the cleaning step.
+- Classes are unbalanced: Optimal 42.6%, Dry_Stress 23.7%, Adverse 22.4%, High_Humidity 7.3%, Heat_Stress 4.0%.
+- We use `environmental_condition` as the target for now — still to confirm with the instructor.
 
-Branch `data/02-leakage-eda` (Tasks 5-7) is in `notebooks/02_leakage_and_exploration.ipynb`. Quick version: the irrigation columns just repeat Dry_Stress, so we remove them later. Classes are quite unbalanced (Optimal 42.6%, Heat_Stress only 4.0%).
+## Next
 
-Next: Tasks 8-9 (cleaning).
+Tasks 8-9: the cleaned dataset (`data/03-cleaning`).
