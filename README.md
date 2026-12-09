@@ -25,7 +25,7 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 - 15,000 rows, 32 columns. No missing values, no duplicates, no impossible values. Timestamps: 2024-01-01 to 2024-11-08, in order, every 30 minutes.
 - The irrigation columns (`irrigation_status`, `irrigation_amount_l`, `water_flow_rate_l_min`) just repeat Dry_Stress, so we remove them at the cleaning step.
 - Classes are unbalanced: Optimal 42.6%, Dry_Stress 23.7%, Adverse 22.4%, High_Humidity 7.3%, Heat_Stress 4.0%.
-- We use `environmental_condition` as the target for now — still to confirm with the instructor.
+- Target: `environmental_condition` — multi-class environmental stress states, confirmed in the project brief (§4 main task, §5.2 target drift).
 
 ## Next
 
