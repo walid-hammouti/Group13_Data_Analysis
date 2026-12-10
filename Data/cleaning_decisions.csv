@@ -1,0 +1,13 @@
+scope,rule,action,rule_type,reason,evidence
+all rows,row_id = 0..n-1 in file order,keep unchanged,fixed,"permanent id from notebook 01, needed to trace every row",15000 unique row_id values
+missing values,0 missing in every column (notebook 01),no imputation,fixed,nothing to impute,data_quality_report.csv
+duplicate rows,0 duplicate rows / timestamps (notebook 01),no rows removed,fixed,nothing duplicated,data_quality_report.csv
+impossible values,0 values outside fixed physical bounds (notebook 01),no clipping or removal,fixed,"nothing impossible found, and thresholds must not be learned here",data_quality_report.csv
+irrigation_status,leakage column (notebook 02),remove from data_clean.csv (kept in raw copy),fixed,"action taken because of Dry_Stress, encodes the target",leakage_review.csv: On = Dry_Stress 100%
+irrigation_amount_l,leakage column (notebook 02),remove from data_clean.csv (kept in raw copy),fixed,"action taken because of Dry_Stress, encodes the target",leakage_review.csv: On = Dry_Stress 100%
+water_flow_rate_l_min,leakage column (notebook 02),remove from data_clean.csv (kept in raw copy),fixed,"action taken because of Dry_Stress, encodes the target",leakage_review.csv: On = Dry_Stress 100%
+sensor_node_id,"audit metadata, not a predictor",move to data_metadata.csv,fixed,"identifies where/who measured, kept for audit and group splits",spec: data_metadata.csv contents
+field_zone,"audit metadata, not a predictor",move to data_metadata.csv,fixed,"identifies where/who measured, kept for audit and group splits",spec: data_metadata.csv contents
+latitude,"audit metadata, not a predictor",move to data_metadata.csv,fixed,"identifies where/who measured, kept for audit and group splits",spec: data_metadata.csv contents
+longitude,"audit metadata, not a predictor",move to data_metadata.csv,fixed,"identifies where/who measured, kept for audit and group splits",spec: data_metadata.csv contents
+timestamp + numeric columns,parse/format only,"timestamp to datetime, numeric columns to numeric",fixed,"same values, just usable types; no learned parameters",no NaN introduced (checked in section 2)
