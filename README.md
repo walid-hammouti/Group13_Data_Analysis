@@ -29,4 +29,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Tasks 8-9: the cleaned dataset (`data/03-cleaning`).
+Branch `data/03-cleaning` (Tasks 8-9) is in `notebooks/03_cleaning.ipynb`.
