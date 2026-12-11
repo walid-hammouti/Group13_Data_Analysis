@@ -12,6 +12,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Leakage check, target distribution, summaries and pictures. Nothing is fitted here.
    → `Data/Exploratory_Data.csv`, `Data/class_distribution.csv`, `Data/leakage_review.csv`, figures in `Results/Figures/`
 
+3. **`notebooks/03_cleaning.ipynb`** — Tasks 8-9 (branch `data/03-cleaning`)
+   Fixed rules only: remove the leakage columns, move metadata out, parse types. No rows removed, nothing learned from the data.
+   → `Data/data_clean.csv`, `Data/data_metadata.csv`, `Data/cleaning_decisions.csv`, `Data/dataset_manifest.json`
+
 ## Run it
 
 ```bash
@@ -29,4 +33,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Branch `data/03-cleaning` (Tasks 8-9) is in `notebooks/03_cleaning.ipynb`.
+Step 1 (time axis, FERKIOUI Akram): branch `analysis/step01-time-axis`.

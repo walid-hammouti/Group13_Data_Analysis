@@ -4,5 +4,7 @@
 - `data_quality_report.csv` — checks from Tasks 1-4
 - `leakage_review.csv` — leakage decisions from Task 5
 - `Exploratory_Data.csv`, `class_distribution.csv` — exploration from Tasks 6-7
+- `data_clean.csv`, `data_metadata.csv` — cleaned dataset + metadata from Tasks 8-9
+- `cleaning_decisions.csv`, `dataset_manifest.json` — rules and manifest from Tasks 8-9
 
 The original `precision_agriculture_dataset.csv` can stay in the folder above the repo or in `Data/`. The notebooks find it either way.
