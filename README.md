@@ -16,6 +16,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Fixed rules only: remove the leakage columns, move metadata out, parse types. No rows removed, nothing learned from the data.
    → `Data/data_clean.csv`, `Data/data_metadata.csv`, `Data/cleaning_decisions.csv`, `Data/dataset_manifest.json`
 
+4. **`notebooks/04_time_axis.ipynb`** — Step 1 (branch `analysis/step01-time-axis`)
+   Timestamp axis only: order, 30-minute interval, gaps, sparse periods. The file as a whole is a perfect 30-min grid, but each sensor is sparse (~500 records, ~96% empty slots).
+   → `Data/Exploratory_temporal.csv`, `Results/Figures/timestamp_checks.png`
+
 ## Run it
 
 ```bash
@@ -33,4 +37,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 1 (time axis, FERKIOUI Akram): branch `analysis/step01-time-axis`.
+Step 2 (sensors/zones, FERKIOUI Akram): branch `analysis/step02-spatial`.
