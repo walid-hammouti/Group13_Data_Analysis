@@ -6,5 +6,6 @@
 - `Exploratory_Data.csv`, `class_distribution.csv` — exploration from Tasks 6-7
 - `data_clean.csv`, `data_metadata.csv` — cleaned dataset + metadata from Tasks 8-9
 - `cleaning_decisions.csv`, `dataset_manifest.json` — rules and manifest from Tasks 8-9
+- `Exploratory_temporal.csv` — time-axis checks per variable × sensor (Step 1; cycle tests added in Step 3)
 
 The original `precision_agriculture_dataset.csv` can stay in the folder above the repo or in `Data/`. The notebooks find it either way.
