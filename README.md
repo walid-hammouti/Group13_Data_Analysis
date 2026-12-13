@@ -20,6 +20,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Timestamp axis only: order, 30-minute interval, gaps, sparse periods. The file as a whole is a perfect 30-min grid, but each sensor is sparse (~500 records, ~96% empty slots).
    → `Data/Exploratory_temporal.csv`, `Results/Figures/timestamp_checks.png`
 
+5. **`notebooks/05_sensors_and_zones.ipynb`** — Step 2 (branch `analysis/step02-spatial`)
+   Sensors/zones/coordinates diagnostics. Every sensor is in every zone and lat/lon change every record, so there is no spatial grouping to use.
+   → `Data/spatial_diagnostics.csv`, `Data/sensor_zone_cross_tab.csv`, `Results/spatial_group_decision.md`
+
 ## Run it
 
 ```bash
@@ -37,4 +41,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 2 (sensors/zones, FERKIOUI Akram): branch `analysis/step02-spatial`.
+Step 3 (cycles, FERKIOUI Akram): branch `analysis/step03-cycles`.
