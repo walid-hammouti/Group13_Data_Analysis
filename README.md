@@ -24,6 +24,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Sensors/zones/coordinates diagnostics. Every sensor is in every zone and lat/lon change every record, so there is no spatial grouping to use.
    → `Data/spatial_diagnostics.csv`, `Data/sensor_zone_cross_tab.csv`, `Results/spatial_group_decision.md`
 
+6. **`notebooks/06_cycles.ipynb`** — Step 3 (branch `analysis/step03-cycles`)
+   ACF/PACF, ADF/KPSS, Ljung-Box, hourly/daily profiles, target drift. Strong daily cycle on the global grid, no seasonal cycle and no drift; per-sensor lags are in record order (irregular), said plainly in the file.
+   → `Data/Exploratory_temporal.csv` (Step 3 tests added), figures `acf_pacf.png`, `seasonality_mesure.png`, `target_drift_mesure.png`, `date_per_hour.png`
+
 ## Run it
 
 ```bash
@@ -41,4 +45,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 3 (cycles, FERKIOUI Akram): branch `analysis/step03-cycles`.
+Step 4 (lead-lag, FERKIOUI Akram): branch `analysis/step04-lead-lag`.
