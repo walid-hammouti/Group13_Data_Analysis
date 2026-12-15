@@ -28,6 +28,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    ACF/PACF, ADF/KPSS, Ljung-Box, hourly/daily profiles, target drift. Strong daily cycle on the global grid, no seasonal cycle and no drift; per-sensor lags are in record order (irregular), said plainly in the file.
    → `Data/Exploratory_temporal.csv` (Step 3 tests added), figures `acf_pacf.png`, `seasonality_mesure.png`, `target_drift_mesure.png`, `date_per_hour.png`
 
+7. **`notebooks/07_lead_lag.ipynb`** — Step 4 (branch `analysis/step04-lead-lag`)
+   Cross-correlations at lags -6 h..+6 h. Lag 0 wins for the 40 pairs with a real correlation; the other pairs' best lags are tiny noise (max |corr| 0.029) and the big links vanish after removing the hour-of-day mean: no variable clearly leads another by hours. Future-directed lags are flagged not usable.
+   → `Data/lead_lag_analysis.csv`, `Results/Figures/lead_lag_plot.png`
+
 ## Run it
 
 ```bash
@@ -45,4 +49,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 4 (lead-lag, FERKIOUI Akram): branch `analysis/step04-lead-lag`.
+Step 5 (holdout split, HAMMOUTI Walid): branch `split/step05-holdout`. FERKIOUI Akram returns at Step 8.
