@@ -40,6 +40,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Stratified 10-fold × 3 repeats (seeds 42/43/44) inside development only — gap and test untouched.
    → `Data/splits_stratified.csv`, `Data/splits_stratified.json`, `Data/stratified_class_counts.csv`, `Data/stratified_cv_config.json`
 
+10. **`notebooks/10_temporal_split.ipynb`** — Step 7 (branch `split/step07-temporal`)
+    TimeSeriesSplit: 5 expanding folds with a 48-row (24 h) gap, development only.
+    → `Data/splits_temporal.csv`, `Data/splits_temporal.json`, `Data/temporal_fold_summary.csv`, `Data/temporal_class_counts.csv`, `Data/temporal_cv_config.json`
+
 ## Run it
 
 ```bash
@@ -57,4 +61,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 7 (TimeSeriesSplit inside development, HAMMOUTI Walid): branch `split/step07-temporal`. FERKIOUI Akram returns at Step 8.
+Step 8 (spatial GroupKFold, FERKIOUI Akram): branch `split/step08-group`.
