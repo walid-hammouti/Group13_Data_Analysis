@@ -32,6 +32,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Cross-correlations at lags -6 h..+6 h. Lag 0 wins for the 40 pairs with a real correlation; the other pairs' best lags are tiny noise (max |corr| 0.029) and the big links vanish after removing the hour-of-day mean: no variable clearly leads another by hours. Future-directed lags are flagged not usable.
    → `Data/lead_lag_analysis.csv`, `Results/Figures/lead_lag_plot.png`
 
+8. **`notebooks/08_holdout_split.ipynb`** — Step 5 (branch `split/step05-holdout`)
+   Chronological holdout: last 20% is the locked test, 48 rows (24 h) before it are the gap, the rest is development.
+   → `Data/dev_index.csv`, `Data/gap_index.csv`, `Data/test_index.csv`, `Data/split_summary.json`
+
 ## Run it
 
 ```bash
@@ -49,4 +53,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 5 (holdout split, HAMMOUTI Walid): branch `split/step05-holdout`. FERKIOUI Akram returns at Step 8.
+Step 6 (stratified K-Fold inside development, HAMMOUTI Walid): branch `split/step06-stratified`. FERKIOUI Akram returns at Step 8.

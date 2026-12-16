@@ -9,5 +9,6 @@
 - `Exploratory_temporal.csv` — time-axis checks per variable × sensor (Step 1; cycle tests added in Step 3)
 - `spatial_diagnostics.csv`, `sensor_zone_cross_tab.csv` — sensor/zone/coordinate diagnostics (Step 2)
 - `lead_lag_analysis.csv` — cross-correlations at lags -6 h..+6 h per pair (Step 4; future lags flagged not usable)
+- `dev_index.csv`, `gap_index.csv`, `test_index.csv`, `split_summary.json` — chronological holdout split (Step 5)
 
 The original `precision_agriculture_dataset.csv` can stay in the folder above the repo or in `Data/`. The notebooks find it either way.
