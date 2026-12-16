@@ -1,0 +1,28 @@
+{
+  "rule": "chronological: last 20% = test, 48 rows (24 h) before it = gap, rest = development",
+  "target": "environmental_condition",
+  "dataset_source_filename": "precision_agriculture_dataset_raw.csv",
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "total_rows": 15000,
+  "gap_rows": 48,
+  "gap_hours": 24,
+  "test_fraction": 0.2,
+  "development": {
+    "rows": 11952,
+    "start": "2024-01-01 00:00:00",
+    "end": "2024-09-05 23:30:00"
+  },
+  "gap": {
+    "rows": 48,
+    "start": "2024-09-06 00:00:00",
+    "end": "2024-09-06 23:30:00"
+  },
+  "test": {
+    "rows": 3000,
+    "start": "2024-09-07 00:00:00",
+    "end": "2024-11-08 11:30:00"
+  },
+  "ordering": "by timestamp, no shuffling",
+  "note": "test is locked: CV folds (Steps 6-8) are made in development only"
+}
