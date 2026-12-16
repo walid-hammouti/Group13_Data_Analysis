@@ -36,6 +36,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
    Chronological holdout: last 20% is the locked test, 48 rows (24 h) before it are the gap, the rest is development.
    → `Data/dev_index.csv`, `Data/gap_index.csv`, `Data/test_index.csv`, `Data/split_summary.json`
 
+9. **`notebooks/09_stratified_kfold.ipynb`** — Step 6 (branch `split/step06-stratified`)
+   Stratified 10-fold × 3 repeats (seeds 42/43/44) inside development only — gap and test untouched.
+   → `Data/splits_stratified.csv`, `Data/splits_stratified.json`, `Data/stratified_class_counts.csv`, `Data/stratified_cv_config.json`
+
 ## Run it
 
 ```bash
@@ -53,4 +57,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 6 (stratified K-Fold inside development, HAMMOUTI Walid): branch `split/step06-stratified`. FERKIOUI Akram returns at Step 8.
+Step 7 (TimeSeriesSplit inside development, HAMMOUTI Walid): branch `split/step07-temporal`. FERKIOUI Akram returns at Step 8.
