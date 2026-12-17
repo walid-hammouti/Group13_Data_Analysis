@@ -44,6 +44,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     TimeSeriesSplit: 5 expanding folds with a 48-row (24 h) gap, development only.
     → `Data/splits_temporal.csv`, `Data/splits_temporal.json`, `Data/temporal_fold_summary.csv`, `Data/temporal_class_counts.csv`, `Data/temporal_cv_config.json`
 
+11. **`notebooks/11_group_splits.ipynb`** — Step 8 (branch `split/step08-group`)
+    Spatial groups re-checked on development rows: sensor/zone/coordinates are not places, so no GroupKFold splits are created — the files record the decision instead.
+    → `Data/splits_spatial.csv`, `Data/splits_spatial.json`, `Data/spatial_cv_config.json`, `Results/spatial_group_decision.md` (updated)
+
 ## Run it
 
 ```bash
@@ -61,4 +65,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 8 (spatial GroupKFold, FERKIOUI Akram): branch `split/step08-group`.
+Step 9 (preprocessing, HAMMOUTI Walid): branch `model/step09-pipeline`. FERKIOUI Akram returns at Step 11.
