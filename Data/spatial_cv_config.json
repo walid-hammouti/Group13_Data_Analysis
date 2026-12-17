@@ -1,0 +1,10 @@
+{
+  "scheme": "GroupKFold by sensor and by zone (intended)",
+  "n_splits": 5,
+  "status": "not_created_invalid_groups",
+  "reason": "groups are not places: every sensor appears in all 5 zones, lat/lon change record to record, all zones cover the same rectangle (Step 2, re-verified in notebook 11)",
+  "target": "environmental_condition",
+  "dataset": "development only (Data/dev_index.csv, Step 5)",
+  "decision_file": "Results/spatial_group_decision.md",
+  "note": "Do not use as spatial CV. Step 11 spatial must report the group problem instead of spatial scores."
+}
