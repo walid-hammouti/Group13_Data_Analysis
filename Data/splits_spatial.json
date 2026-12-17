@@ -8,6 +8,8 @@
     "rounded latitude/longitude"
   ],
   "dataset": "development only (Data/dev_index.csv, Step 5)",
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
   "rows_in_file": 11952,
   "test_rows": 3000,
   "test_touched": false,
