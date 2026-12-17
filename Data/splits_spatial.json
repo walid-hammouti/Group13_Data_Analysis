@@ -1,0 +1,17 @@
+{
+  "status": "not_created_invalid_groups",
+  "reason": "groups are not places: every sensor appears in all 5 zones, lat/lon change record to record, all zones cover the same rectangle (Step 2, re-verified in notebook 11)",
+  "n_splits_intended": 5,
+  "group_columns_considered": [
+    "sensor_node_id",
+    "field_zone",
+    "rounded latitude/longitude"
+  ],
+  "dataset": "development only (Data/dev_index.csv, Step 5)",
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "rows_in_file": 11952,
+  "test_rows": 3000,
+  "test_touched": false,
+  "evidence": "Results/spatial_group_decision.md (Step 2) + notebooks/11_group_splits.ipynb (Step 8)"
+}

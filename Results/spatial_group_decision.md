@@ -14,3 +14,9 @@ FERKIOUI Akram, branch `analysis/step02-spatial`, notebook `notebooks/05_sensors
 **Spatial GroupKFold by sensor, by zone, or by rounded coordinates is not reliable in this dataset.** The groups would be random subsets of the rows, not disjoint places, so such a split would not test generalization to new locations - it would just look like a random split with a spatial label.
 
 For Step 8 this means: do not present sensor/zone GroupKFold as a spatial evaluation. If a group split is run at all, it must be labelled honestly as a random-like group split, with this file as the reason.
+
+## Step 8 update (FERKIOUI Akram, `split/step08-group`)
+
+Re-verified on the Step 5 development rows (11952 rows): zones per sensor = 5-5, sensors per zone = 30-30, median distinct-latitudes/records per sensor = 1.000. The Step 2 conclusion stands.
+
+**No 5-fold GroupKFold splits by sensor or by zone were created** - the groups are not places, so such folds would not be a spatial evaluation. `Data/splits_spatial.csv` therefore lists the development rows with fold = -1 and `status = not_created_invalid_groups`, and `Data/spatial_cv_config.json` records the reason. Step 11 (spatial) must report this instead of spatial scores.
