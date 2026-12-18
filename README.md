@@ -48,6 +48,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     Spatial groups re-checked on development rows: sensor/zone/coordinates are not places, so no GroupKFold splits are created — the files record the decision instead.
     → `Data/splits_spatial.csv`, `Data/splits_spatial.json`, `Data/spatial_cv_config.json`, `Results/spatial_group_decision.md` (updated)
 
+12. **`notebooks/12_preprocessing_pipeline.ipynb`** — Step 9 (branch `model/step09-pipeline`)
+    Preprocessing fitted on training folds only (imputation, clipping, scaling, encoding), with leakage test — all in the notebook.
+    → leakage test in the notebook
+
 ## Run it
 
 ```bash
@@ -65,4 +69,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 9 (preprocessing, HAMMOUTI Walid): branch `model/step09-pipeline`. FERKIOUI Akram returns at Step 11.
+Step 10 (temporal features, HAMMOUTI Walid): branch `model/step10-features`. FERKIOUI Akram returns at Step 11.
