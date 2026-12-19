@@ -1,0 +1,44 @@
+{
+  "target": "environmental_condition",
+  "source_files": [
+    "Data/data_clean.csv",
+    "Data/data_metadata.csv"
+  ],
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "grouping": "sensor_node_id (lags/rolling computed inside each sensor series)",
+  "ordering": "by timestamp inside each sensor; output sorted by row_id",
+  "formulas": {
+    "hour_sin": "sin(2*pi*hour/24)",
+    "hour_cos": "cos(2*pi*hour/24)",
+    "<col>_lag1": "same sensor, previous available record (shift +1)",
+    "<col>_lag2": "same sensor, two records back (shift +2)",
+    "<col>_rolling_mean_prev3": "mean of the 3 records before the current one (same sensor)"
+  },
+  "source_columns": [
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_moisture_pct",
+    "soil_temperature_c"
+  ],
+  "feature_columns": [
+    "hour_sin",
+    "hour_cos",
+    "air_temperature_c_lag1",
+    "air_temperature_c_lag2",
+    "air_temperature_c_rolling_mean_prev3",
+    "relative_humidity_pct_lag1",
+    "relative_humidity_pct_lag2",
+    "relative_humidity_pct_rolling_mean_prev3",
+    "soil_moisture_pct_lag1",
+    "soil_moisture_pct_lag2",
+    "soil_moisture_pct_rolling_mean_prev3",
+    "soil_temperature_c_lag1",
+    "soil_temperature_c_lag2",
+    "soil_temperature_c_rolling_mean_prev3"
+  ],
+  "lag_direction": "past only - no future measurement is used",
+  "boundary_handling": "first records per sensor keep NaN lag/rolling values (30 sensors x first 1/2/3 records); imputation happens later in the Step 9 pipeline fitted on training folds",
+  "availability_assumption": "at prediction time t, only records with timestamp < t (same sensor) plus the current timestamp hour are used",
+  "rows": 15000,
+  "script": "src/temporal_features.py"
+}
