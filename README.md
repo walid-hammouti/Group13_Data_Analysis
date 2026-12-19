@@ -52,6 +52,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     Preprocessing fitted on training folds only (imputation, clipping, scaling, encoding), with leakage test — all in the notebook.
     → leakage test in the notebook
 
+13. **`notebooks/13_temporal_features.ipynb`** — Step 10 (branch `model/step10-features`)
+    Hour sin/cos + lag-1/lag-2/rolling mean of the previous 3 records, per sensor, past values only.
+    → `src/temporal_features.py`, `Data/temporal_features.csv`, `Data/temporal_feature_manifest.json`
+
 ## Run it
 
 ```bash
@@ -69,4 +73,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 10 (temporal features, HAMMOUTI Walid): branch `model/step10-features`. FERKIOUI Akram returns at Step 11.
+Step 11 (stratified + temporal experiments, FERKIOUI Akram): branch `model/step11-strat-temporal`.
