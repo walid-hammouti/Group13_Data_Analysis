@@ -56,6 +56,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     Hour sin/cos + lag-1/lag-2/rolling mean of the previous 3 records, per sensor, past values only.
     → `src/temporal_features.py`, `Data/temporal_features.csv`, `Data/temporal_feature_manifest.json`
 
+14. **`notebooks/14_experiments_strat_temporal.ipynb`** — Step 11 strat+temporal (branch `model/step11-strat-temporal`)
+    9 candidate models, C1 on stratified 5-fold + temporal folds, C2-C5 one change at a time (stratified, 4 models). Trees ~0.99 macro F1 on both schemes; temporal features give no general gain.
+    → `Data/fold_metrics.csv`, `Data/fold_predictions.csv`, `Data/experiment_config.json`
+
 ## Run it
 
 ```bash
@@ -73,4 +77,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 11 (stratified + temporal experiments, FERKIOUI Akram): branch `model/step11-strat-temporal`.
+Step 11 spatial (FERKIOUI Akram): branch `model/step11-spatial` — expected to report the Step 8 group problem instead of spatial scores.
