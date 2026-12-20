@@ -14,5 +14,7 @@
 - `splits_temporal.csv`, `splits_temporal.json`, `temporal_fold_summary.csv`, `temporal_class_counts.csv`, `temporal_cv_config.json` — expanding temporal folds, gap 48 (Step 7)
 - `temporal_features.csv`, `temporal_feature_manifest.json` — hour cycle + past-only lags/rolling per sensor (Step 10)
 - `splits_spatial.csv`, `splits_spatial.json`, `spatial_cv_config.json` — spatial group decision, no splits created (Step 8)
+- `temporal_features.csv`, `temporal_feature_manifest.json` — hour cycle + past-only lags/rolling per sensor (Step 10)
+- `fold_metrics.csv`, `fold_predictions.csv`, `experiment_config.json` — Step 11 stratified+temporal experiments, own rows (test untouched)
 
 The original `precision_agriculture_dataset.csv` can stay in the folder above the repo or in `Data/`. The notebooks find it either way.
