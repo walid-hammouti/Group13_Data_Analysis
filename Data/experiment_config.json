@@ -1,0 +1,42 @@
+{
+  "target": "environmental_condition",
+  "random_state": 42,
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "dataset": "development only (Data/dev_index.csv, Step 5); test locked and unused",
+  "schemes": {
+    "stratified": "StratifiedKFold(5, shuffle=True, random_state=42) on development rows",
+    "temporal": "Step 7 folds (Data/splits_temporal.csv), gap excluded"
+  },
+  "models": {
+    "dummy_majority": "DummyClassifier(strategy='most_frequent')",
+    "logistic_regression": "LogisticRegression(max_iter=1000, random_state=42)",
+    "knn": "KNeighborsClassifier()",
+    "svm_rbf": "SVC(random_state=42)",
+    "decision_tree": "DecisionTreeClassifier(random_state=42)",
+    "random_forest": "RandomForestClassifier(n_jobs=-1, random_state=42)",
+    "hist_gradient_boosting": "HistGradientBoostingClassifier(early_stopping=False, random_state=42)",
+    "gaussian_nb": "GaussianNB()",
+    "mlp": "MLPClassifier(random_state=42)"
+  },
+  "configs": {
+    "C1": "median imputation, clip (0.001,0.999), standard scaler, base features",
+    "C2": "C1 but numeric imputer = mean",
+    "C3": "C1 but scaler = robust",
+    "C4": "C1 but no clipping",
+    "C5": "C1 + temporal features (Step 10)"
+  },
+  "ablation_models_C2_C5": [
+    "logistic_regression",
+    "knn",
+    "svm_rbf",
+    "random_forest"
+  ],
+  "temporal_scheme_configs": [
+    "C1"
+  ],
+  "main_metric": "f1_macro",
+  "rows_metrics": 170,
+  "rows_predictions": 388440,
+  "note": "SVM has no predict_proba here (probability=False), its auc_roc/pr_auc are empty."
+}
