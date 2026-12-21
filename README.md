@@ -60,6 +60,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     9 candidate models, C1 on stratified 5-fold + temporal folds, C2-C5 one change at a time (stratified, 4 models). Trees ~0.99 macro F1 on both schemes; temporal features give no general gain.
     → `Data/fold_metrics.csv`, `Data/fold_predictions.csv`, `Data/experiment_config.json`
 
+15. **`notebooks/15_experiments_spatial.ipynb`** — Step 11 spatial (branch `model/step11-spatial`)
+    Spatial groups re-checked: not valid places, so no spatial scores — recorded as decision rows instead.
+    → `Data/fold_metrics.csv` (own rows appended), `Data/spatial_experiment_config.json`
+
 ## Run it
 
 ```bash
@@ -77,4 +81,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 11 spatial (FERKIOUI Akram): branch `model/step11-spatial` — expected to report the Step 8 group problem instead of spatial scores.
+Step 11 comparison (FERKIOUI Akram): branch `model/step11-comparison`.
