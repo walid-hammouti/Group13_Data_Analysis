@@ -1,0 +1,25 @@
+{
+  "status": "not_created_invalid_groups",
+  "reason": "groups are not places: every sensor in all 5 zones, lat/lon change record to record, all zones cover the same rectangle (Steps 2/8, re-verified above)",
+  "intended_schemes": [
+    "GroupKFold(5) by sensor_node_id",
+    "GroupKFold(5) by field_zone"
+  ],
+  "intended_models": [
+    "dummy_majority",
+    "logistic_regression",
+    "knn",
+    "svm_rbf",
+    "decision_tree",
+    "random_forest",
+    "hist_gradient_boosting",
+    "gaussian_nb",
+    "mlp"
+  ],
+  "config_intended": "C1",
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "dataset": "development only (Data/dev_index.csv, Step 5); test locked and unused",
+  "rows_appended_to_fold_metrics": 18,
+  "rows_appended_to_fold_predictions": 0
+}
