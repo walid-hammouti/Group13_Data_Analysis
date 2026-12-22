@@ -64,6 +64,10 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     Spatial groups re-checked: not valid places, so no spatial scores — recorded as decision rows instead.
     → `Data/fold_metrics.csv` (own rows appended), `Data/spatial_experiment_config.json`
 
+16. **`notebooks/16_comparison.ipynb`** — Step 11 comparison (branch `model/step11-comparison`)
+    Mean/std over folds for every model and config, confusion matrices for the best model, comparison figure and discussion. Spatial stays "not evaluated" in the table.
+    → `Data/compare_cv_results.csv`, `Results/Figures/confusion_matrix.png`, `Results/Figures/cv_results_comparison.png`, `Results/step11_discussion.md`
+
 ## Run it
 
 ```bash
@@ -81,4 +85,4 @@ Then open a notebook and **Run All**. The dataset (`precision_agriculture_datase
 
 ## Next
 
-Step 11 comparison (FERKIOUI Akram): branch `model/step11-comparison`.
+Report and slides (23 Dec, HAMMOUTI Walid + FERKIOUI Akram): branch `docs/report-slides`.
