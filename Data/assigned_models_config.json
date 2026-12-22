@@ -1,0 +1,25 @@
+{
+  "assigned_models": [
+    "extra_trees",
+    "mlp (standard, notebook 14)",
+    "mlp_h100_50",
+    "mlp_tanh",
+    "stacking_logistic"
+  ],
+  "target": "environmental_condition",
+  "random_state": 42,
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "dataset": "development only (Data/dev_index.csv, Step 5); test locked and unused",
+  "schemes": {
+    "stratified": "same 5 folds as notebook 14 (StratifiedKFold, seed 42)",
+    "temporal": "Step 7 folds (Data/splits_temporal.csv), gap excluded"
+  },
+  "config": "C1 (Step 9 pipeline defaults, base features)",
+  "stacking": "StackingClassifier, meta = LogisticRegression, internal cv = StratifiedKFold(5, seed 42), bases = extra_trees + random_forest + hist_gradient_boosting + logistic_regression (each own preprocessing); MLP excluded from stack for cost",
+  "mlp_variants_schemes": "mlp_h100_50 and mlp_tanh run on stratified only (model ablation vs standard MLP in notebook 14)",
+  "rows_appended_metrics": 30,
+  "rows_appended_predictions": 67728,
+  "previous_fold_metrics_rows": 188,
+  "previous_fold_predictions_rows": 388440
+}
