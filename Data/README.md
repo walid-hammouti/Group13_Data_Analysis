@@ -17,5 +17,6 @@
 - `temporal_features.csv`, `temporal_feature_manifest.json` — hour cycle + past-only lags/rolling per sensor (Step 10)
 - `fold_metrics.csv`, `fold_predictions.csv`, `experiment_config.json` — Step 11 stratified+temporal experiments, own rows (test untouched)
 - `spatial_experiment_config.json` — Step 11 spatial outcome: not evaluated, invalid groups (supporting file)
+- `compare_cv_results.csv` — Step 11 comparison aggregates, mean/std over folds (spatial rows empty, n_folds = 0)
 
 The original `precision_agriculture_dataset.csv` can stay in the folder above the repo or in `Data/`. The notebooks find it either way.
