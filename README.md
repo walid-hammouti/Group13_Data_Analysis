@@ -68,6 +68,18 @@ Hi, this is HAMMOUTI Walid and FERKIOUI Akram, and this is our Part 1 mini-proje
     Mean/std over folds for every model and config, confusion matrices for the best model, comparison figure and discussion. Spatial stays "not evaluated" in the table.
     → `Data/compare_cv_results.csv`, `Results/Figures/confusion_matrix.png`, `Results/Figures/cv_results_comparison.png`, `Results/step11_discussion.md`
 
+17. **`notebooks/17_assigned_models.ipynb`** — Step 11 assigned models (branch `model/step11-assigned-models`)
+    Extra Trees, MLP variants and Stacking (our assigned models) on the same folds under C1; rows appended to the Step 11 files.
+    → `Data/assigned_models_config.json`
+
+18. **`notebooks/18_leakage_checks.ipynb`** — leakage checks (branch `release/leakage-checks`)
+    All mandatory checks recorded (9 pass, 2 not-applicable documented, 1 known C5 limitation documented).
+    → `src/leakage_checks.py`, `Results/leakage_check_results.csv`
+
+19. **`notebooks/19_assigned_preprocessing.ipynb`** — assigned-model preprocessing comparisons (branch `release/leakage-checks`)
+    Extra Trees C4, MLP C2/C3, Stacking C4 vs their C1 results — no material difference anywhere.
+    → `Data/assigned_preprocessing_config.json`
+
 ## Run it
 
 ```bash
@@ -75,6 +87,8 @@ pip install -r requirements.txt
 ```
 
 Then open a notebook and **Run All**. The dataset (`precision_agriculture_dataset.csv`) can be in the folder above the repo, in `Data/`, or in `Data/raw/` — the notebooks find it.
+
+Notebook order for a full from-scratch run: `01`–`15` in order, then **`17`, `19`, `16`, `18`** (16 aggregates the assigned-model rows from 17/19; its self-check also passes if run numerically earlier, just without those rows).
 
 ## What we found so far
 
