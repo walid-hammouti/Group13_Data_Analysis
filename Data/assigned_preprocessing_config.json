@@ -1,0 +1,16 @@
+{
+  "scope": "selected preprocessing comparisons for assigned models (Extra Trees, MLP, Stacking); C1 results in notebooks 14/17",
+  "jobs": {
+    "extra_trees_c4": "C4 (no clipping), both schemes",
+    "mlp_c2": "C2 (mean imputation), both schemes",
+    "mlp_c3": "C3 (robust scaling), both schemes",
+    "stacking_c4": "C4 (no clipping) at stack level, both schemes; bases/meta as in notebook 17"
+  },
+  "target": "environmental_condition",
+  "random_state": 42,
+  "dataset_source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "dataset_script_version": "1.0",
+  "rows_appended_metrics": 40,
+  "previous_fold_metrics_rows": 218,
+  "previous_fold_predictions_rows": 456168
+}
