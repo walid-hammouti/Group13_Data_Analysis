@@ -184,6 +184,33 @@ def run_checks(root):
         "lag1 = previous same-sensor record; 0 test rows in folds", f"lag1 matches previous record for all rows: {lag_matches}",
         "pass" if lag_matches and not outside else "fail", "temporal_feature_manifest.json, temporal_features.csv")
 
+    # 12. C5 temporal features were computed before the stratified split (Step 10 file):
+    # a training row's lag features can come from a validation row of the same sensor.
+    # Past-only per row, but the stratified folds are not independent for C5. Temporal folds: no such rows.
+    from sklearn.model_selection import StratifiedKFold
+
+    ordered = clean.merge(meta, on="row_id").sort_values(["sensor_node_id", "timestamp"])
+    sources = {}
+    for _, g in ordered.groupby("sensor_node_id", sort=False):
+        ids = g["row_id"].tolist()
+        for i, rid in enumerate(ids):
+            sources[rid] = [ids[i - k] for k in (1, 2, 3) if i >= k]
+    dev_sorted = clean[clean.row_id.isin(dev_ids)].sort_values("row_id").reset_index(drop=True)
+    skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    lag1_counts, any3_counts = [], []
+    for tr_idx, va_idx in skf.split(dev_sorted, dev_sorted[target]):
+        tr_ids = set(dev_sorted.row_id.iloc[tr_idx])
+        va_ids = set(dev_sorted.row_id.iloc[va_idx])
+        lag1_counts.append(sum(1 for r in tr_ids if sources[r] and sources[r][0] in va_ids))
+        any3_counts.append(sum(1 for r in tr_ids if any(s in va_ids for s in sources[r])))
+    temp_cross = 0
+    for f in temporal:
+        va_ids = set(f["validation_row_ids"])
+        temp_cross += sum(1 for r in f["train_row_ids"] if any(s in va_ids for s in sources[r]))
+    add("C5 features vs stratified folds", "training rows whose lag/rolling sources belong to the validation fold (C5, Step 10 features computed before splitting)",
+        "0 rows (independent folds)", f"stratified: ~{int(np.mean(lag1_counts))} train rows/fold lag1-source in validation, ~{int(np.mean(any3_counts))} any prev-3 source; temporal: {temp_cross}",
+        "known_limitation_documented", "notebooks/14 (sec. 4), 16 (sec. 3), 18; temporal C5 unaffected, treat temporal as stronger evidence")
+
     return pd.DataFrame(results)
 
 
