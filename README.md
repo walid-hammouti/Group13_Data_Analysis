@@ -96,7 +96,3 @@ Notebook order for a full from-scratch run: `01`–`15` in order, then **`17`, `
 - The irrigation columns (`irrigation_status`, `irrigation_amount_l`, `water_flow_rate_l_min`) just repeat Dry_Stress, so we remove them at the cleaning step.
 - Classes are unbalanced: Optimal 42.6%, Dry_Stress 23.7%, Adverse 22.4%, High_Humidity 7.3%, Heat_Stress 4.0%.
 - Target: `environmental_condition` — multi-class environmental stress states, confirmed in the project brief (§4 main task, §5.2 target drift).
-
-## Next
-
-Report and slides (23 Dec, HAMMOUTI Walid + FERKIOUI Akram): branch `docs/report-slides`.
